@@ -1,0 +1,2 @@
+VLSI Learning
+This file is used to demonstrate a merge conflict.
