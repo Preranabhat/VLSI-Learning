@@ -1,2 +1,3 @@
 VLSI Learning
-This file is used to demonstrate a merge conflict.
+This file demonstrates how Git merge conflicts are resolved.
+Both branch changes were reviewed and combined.
